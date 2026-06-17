@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7f6;
+    color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    flex-shrink: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    color: #065f46;
+}
+
+nav {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.center a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.center a:hover {
+    color: #0f766e;
+}
+
+.profile-box {
+    background-color: #e5e7eb;
+    padding: 8px 15px;
+    font-weight: 500;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+/* Center card */
+.card {
+    background-color: white;
+    padding: 40px;
+    width: 600px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    color: #065f46;
+}
+
+/* Options grid */
+.options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.option-box {
+    background-color: #f9fafb;
+    border: 1px solid black;
+    padding: 20px;
+    width: 150px;
+    text-align: center;
+    font-weight: bold;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
+
+.option-box:hover {
+    background-color: #e5e7eb;
+    color: #065f46;
+}
+
+/* Button */
+.start-btn {
+    background-color: #065f46;
+    color: white;
+    border: none;
+    padding: 15px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.start-btn:hover {
+    background-color: #0f766e;
+}
+
+/* Footer */
+footer {
+    background-color: white;
+    border-top: 1px solid #ddd;
+    padding: 20px 40px;
+    flex-shrink: 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #065f46;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    color: #0f766e;
+}

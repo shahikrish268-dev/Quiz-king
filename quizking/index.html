@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz King – Sign In</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="card">
+
+  <div class="left">
+    <div class="logo">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M3 17l2-7 7-7 7 7 2 7H3z" fill="#0d3d31" opacity="0.15"/>
+        <path d="M12 2L5 9l-2 8h18l-2-8-7-7z" stroke="#0d3d31" stroke-width="1.8" stroke-linejoin="round"/>
+        <rect x="9" y="17" width="6" height="3" rx="1" fill="#0d3d31"/>
+        <rect x="7" y="20" width="10" height="2" rx="1" fill="#0d3d31"/>
+      </svg>
+      Quiz King
+    </div>
+    <div class="left-body left-content" id="leftContent">
+      <h1 id="leftHeading">Master your mind,<br>one question at a time.</h1>
+      <p id="leftSub">Sign in to continue<br>your quiz journey</p>
+    </div>
+  </div>
+
+  <div class="right">
+
+    <div class="panel active" id="signinPanel">
+      <div class="panel-title">Welcome back</div>
+      <div class="panel-sub">Please enter your details to sign in.</div>
+
+      <div class="form-group">
+        <label for="signinEmail">Email Address</label>
+        <input type="email" id="signinEmail" placeholder="name@example.com" autocomplete="email"/>
+        <div class="field-error" id="signinEmailErr">Please enter a valid email.</div>
+      </div>
+
+      <div class="form-group">
+        <div class="label-row">
+          <label for="signinPassword" style="margin-bottom:0">Password</label>
+          <a href="#">Forgot?</a>
+        </div>
+        <input type="password" id="signinPassword" placeholder="••••••••" style="margin-top:6px" autocomplete="current-password"/>
+        <div class="field-error" id="signinPassErr">Password is required.</div>
+      </div>
+
+      <div class="checkbox-row">
+        <input type="checkbox" id="staySignedIn"/>
+        <label for="staySignedIn" class="checkbox-text">Stay signed in for 30 days</label>
+      </div>
+
+      <button class="btn-primary" onclick="handleSignIn()">
+        Sign In <span class="arrow">→</span>
+      </button>
+
+      <div class="divider">
+        <hr/><span>or continue with</span><hr/>
+      </div>
+
+      <div class="switch-row">
+        New to the kingdom? <a onclick="switchPanel('signup')">Create an account</a>
+      </div>
+    </div>
+
+    <div class="panel" id="signupPanel">
+      <div class="panel-title">Create account</div>
+      <div class="panel-sub">Join the kingdom and start your quiz journey.</div>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="firstName">First Name</label>
+          <input type="text" id="firstName" placeholder="Jane"/>
+          <div class="field-error" id="firstNameErr">Required.</div>
+        </div>
+        <div class="form-group">
+          <label for="lastName">Last Name</label>
+          <input type="text" id="lastName" placeholder="Doe"/>
+          <div class="field-error" id="lastNameErr">Required.</div>
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="signupEmail">Email Address</label>
+        <input type="email" id="signupEmail" placeholder="name@example.com" autocomplete="email"/>
+        <div class="field-error" id="signupEmailErr">Please enter a valid email.</div>
+      </div>
+
+      <div class="form-group">
+        <label for="signupPassword">Password</label>
+        <input type="password" id="signupPassword" placeholder="At least 8 characters" oninput="updateStrength()" autocomplete="new-password"/>
+        <div class="strength-bar">
+          <span id="s1"></span><span id="s2"></span><span id="s3"></span><span id="s4"></span>
+        </div>
+        <div class="strength-label" id="strengthLabel"></div>
+        <div class="field-error" id="signupPassErr">Use at least 8 characters.</div>
+      </div>
+
+      <button class="btn-primary" onclick="handleSignUp()">
+        Create Account <span class="arrow">→</span>
+      </button>
+
+      <div class="switch-row">
+        Already have an account? <a onclick="switchPanel('signin')">Sign in</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>© 2026 Quiz King. All rights reserved.</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

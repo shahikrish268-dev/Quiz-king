@@ -1,0 +1,154 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f5f7f6;
+    color: #1f2937;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+header {
+    flex-shrink: 0;
+}
+
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    color: #065f46;
+}
+
+nav {
+    background-color: white;
+    border-bottom: 1px solid #ddd;
+}
+
+.center a {
+    margin: 0 15px;
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+.center a:hover {
+    color: #0f766e;
+}
+
+.profile-box {
+    background-color: #e5e7eb;
+    padding: 8px 15px;
+    font-weight: 500;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+/* Card */
+.card {
+    background-color: white;
+    padding: 30px;
+    width: 500px;
+    box-shadow: 0 2px 5px rgba(0,0,0,100);
+    text-align: left;
+}
+
+.card h1 {
+    margin-bottom: 20px;
+    color: #065f46;
+}
+
+/* User info */
+.user-info {
+    margin-bottom: 20px;
+}
+
+.badge {
+    background-color: #065f46;
+    color: white;
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+/* Settings */
+.setting {
+    margin-bottom: 15px;
+}
+
+.setting p {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.setting small {
+    color: #555;
+}
+
+/* Buttons */
+.logout-btn {
+    background-color: #dc2626;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+.logout-btn:hover {
+    background-color: #b91c1c;
+}
+
+.delete-link {
+    margin-top: 10px;
+}
+
+.delete-link a {
+    color: #dc2626;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.delete-link a:hover {
+    text-decoration: underline;
+}
+
+/* Footer */
+footer {
+    background-color: white;
+    border-top: 1px solid #ddd;
+    padding: 20px 40px;
+    flex-shrink: 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #333;
+    font-size: 14px;
+}
+
+.footer-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #065f46;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    color: #0f766e;
+}
+

@@ -1,0 +1,115 @@
+/* Basic page setup */
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* The main outer card container */
+.main-box {
+    background-color: white;
+    width: 800px;
+    height: 500px;
+    margin: 100px auto 50px auto; /* Centered on screen with top/bottom margin */
+    border-radius: 8px;
+    overflow: hidden; /* Keeps the green background corners clipped inside the card */
+}
+
+/* Splits the layout in half */
+.left-side {
+    background-color: #72ecb1; /* Mint green color */
+    width: 40%;
+    height: 100%;
+    float: left; /* Old school basic side-by-side trick */
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.right-side {
+    width: 60%;
+    height: 100%;
+    float: left;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+/* Left side text styling */
+.logo {
+    font-weight: bold;
+    margin-top: 0;
+    margin-bottom: 60px;
+}
+
+.left-side h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.green-text {
+    font-size: 16px;
+    color: #111;
+}
+
+/* Right side form styling */
+.right-side h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.sub-heading {
+    color: #555;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+/* Simple stacked form elements */
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #777;
+    border-radius: 3px;
+    box-sizing: border-box;
+}
+
+/* Very plain green button matching the screenshot */
+button {
+    background-color: #0f4c3a; /* Dark green */
+    color: white;
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    margin-top: 5px;
+}
+
+.footer-link {
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+.footer-link a {
+    color: blue;
+    text-decoration: underline;
+}
+
+/* The fixed footer at the absolute bottom center */
+.bottom-footer {
+    text-align: center;      /* Centers the text inside the footer block */
+    width: 100%;             /* Spans the whole screen width */
+    position: absolute;      
+    bottom: 30px;            /* Sits 30px from the bottom window edge */
+    font-size: 14px;
+    color: #000;
+}

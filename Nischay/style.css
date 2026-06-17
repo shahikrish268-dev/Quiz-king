@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9f7;
+}
+
+/* Navbar */
+nav {
+    background: white;
+    border-bottom: 1px solid #bec9c3;
+    padding: 0 40px;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav span {
+    font-weight: bold;
+    color: #005543;
+    font-size: 20px;
+}
+
+nav ul {
+    display: flex;
+    gap: 28px;
+    list-style: none;
+}
+
+nav ul li {
+    font-size: 13px;
+    font-weight: bold;
+    color: #3f4945;
+    cursor: pointer;
+}
+
+nav ul li.active {
+    color: #005543;
+    border-bottom: 2px solid #005543;
+    padding-bottom: 4px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.badge {
+    background: #a4f2d9;
+    color: #1e715d;
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 14px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin: 16px 0;
+}
+
+.hero p {
+    color: #3f4945;
+    margin-bottom: 24px;
+}
+
+.btn {
+    background: #005543;
+    color: white;
+    padding: 12px 28px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: 4px;
+    display: inline-block;
+}
+
+.btn.outline {
+    background: none;
+    border: 2px solid #005543;
+    color: #005543;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+/* Categories */
+.cats {
+    background: white;
+    padding: 50px 40px;
+}
+
+.cats h2 {
+    font-size: 22px;
+    margin-bottom: 20px;
+}
+
+.slider {
+    display: flex;
+    gap: 16px;
+    overflow-x: auto; /* simple scroll instead of complex animation */
+    scroll-behavior: smooth;
+    padding-bottom: 8px;
+}
+
+.card {
+    min-width: 200px;
+    background: #f9f9ff;
+    border: 1px solid #bec9c3;
+    padding: 24px;
+    cursor: pointer;
+    font-size: 28px;
+    text-align: center;
+}
+
+.card:hover {
+    border-color: #005543;
+    background: white;
+}
+
+.card h3 {
+    font-size: 17px;
+    margin: 10px 0 4px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #3f4945;
+}
+
+/* Footer */
+footer {
+    background: #f9f9ff;
+    border-top: 1px solid #bec9c3;
+    padding: 24px 40px;
+    text-align: center;
+    color: #3f4945;
+    font-size: 13px;
+}
